@@ -1,0 +1,9 @@
+# prometheus-argo/values.yaml
+alertmanager:
+  enabled: true
+prometheus:
+  prometheusSpec:
+    serviceMonitorSelectorNilUsesHelmValues: false
+grafana:
+  enabled: true
+
